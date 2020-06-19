@@ -1,2 +1,2 @@
 Welcome to the Netpython wiki!
-{"hello":123"}
+{"hello":123",["test{},1"]}
