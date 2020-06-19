@@ -1,2 +1,2 @@
 Welcome to the Netpython wiki!
-<test>test</test>
+{"hello":123"}
