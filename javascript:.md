@@ -1,1 +1,1 @@
-[a](.alert(1))
+<img src='[a](https://google.com)>
